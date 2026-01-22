@@ -49,5 +49,5 @@ El proyecto se desarrolla en tres fases incrementales, cada una integrando nueva
 
 ## Credenciales de Administrador
 
-- **Usuario:** `admin@usac.com` (Fase 2 y 3) [cite: 360, 701]
+- **Usuario:** `admin@usac.com` (Fase 2 y 3)
 - **Contraseña:** `admin123`
